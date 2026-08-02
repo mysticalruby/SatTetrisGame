@@ -1,0 +1,16 @@
+# Local / duplicate game copies
+sat_tetris_review_game/
+sat_tetris_review_gamemaybe/
+sat_tetris_review_gamemaybe.zip
+sat_tetris_review_game_timer_elimination_blue_yellow.html
+
+# Source PDFs and exports (large; questions are already embedded in index.html)
+*.pdf
+sat-tetris-wrong-question-log*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
